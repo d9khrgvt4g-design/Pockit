@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Política de Privacidad y Tratamiento de Datos Personales — Pockit</h1>
-<p><strong>Última actualización:</strong> 1 de noviembre de 2026
+<p><strong>Última actualización:</strong> 9 de diciembre de 2026
 <strong>Vigencia:</strong> desde la fecha de publicación</p>
 <p>Esta política describe cómo la aplicación móvil <strong>Pockit</strong> (la "App") maneja tu información, en cumplimiento de la Ley Estatutaria 1581 de 2012, el Decreto 1377 de 2013 y demás normas concordantes de la República de Colombia, así como de los lineamientos de privacidad del App Store de Apple.</p>
 <h2>1. Responsable</h2>
@@ -32,34 +32,36 @@
 <li><strong>Correo electrónico de contacto:</strong> feedbackpockit@gmail.com</li>
 </ul>
 <h2>2. Principio esencial: tus datos se quedan en tu dispositivo</h2>
-<p>Pockit funciona <strong>en tu iPhone y, por defecto, sin conexión a servidores</strong>. Salvo por las funciones opcionales de importación automática (sección 7), la App:</p>
+<p>Pockit funciona <strong>en tu iPhone y, por defecto, sin conexión a servidores</strong>. Salvo por las funciones opcionales de la sección 7, la App:</p>
 <ul>
 <li><strong>No recolecta, no transmite y no almacena</strong> tus datos personales o financieros en servidores propios ni de terceros.</li>
 <li><strong>No requiere crear una cuenta</strong> ni entregar datos de identificación.</li>
 <li><strong>No usa publicidad ni rastreo</strong> de ningún tipo y no incluye SDKs de terceros. Las estadísticas de uso de la sección 7.4 son propias, <strong>no incluyen datos financieros</strong> y puedes apagarlas.</li>
 <li>El desarrollador <strong>no tiene acceso</strong> a la información que registras en la App.</li>
 </ul>
-<p>Si no activas la importación automática (SMS o Apple Pay) y apagas las estadísticas de uso (sección 7.4), ningún dato sale de tu dispositivo. La ficha de privacidad del App Store refleja únicamente el tratamiento descrito en la sección 7: información financiera, identificadores aleatorios, el historial de compras de la suscripción y datos de uso, todos <strong>no vinculados a tu identidad</strong> y usados solo para la funcionalidad de la App, para prevenir abusos y para mejorarla.</p>
+<p>Si no activas la importación automática (SMS o Apple Pay), apagas las estadísticas de uso (sección 7.4) y no conviertes tus montos a otra moneda con la tasa del día (sección 7.5), ningún dato sale de tu dispositivo. La ficha de privacidad del App Store refleja únicamente el tratamiento descrito en la sección 7: información financiera, identificadores aleatorios, el historial de compras de la suscripción y datos de uso, todos <strong>no vinculados a tu identidad</strong> y usados solo para la funcionalidad de la App, para prevenir abusos y para mejorarla.</p>
 <h2>3. Información que la App guarda localmente en tu dispositivo</h2>
 <p>Aunque no se recolecta información, la App almacena localmente, solo para su funcionamiento:</p>
 <ul>
 <li><strong>Datos financieros que tú registras:</strong> movimientos (gastos, ingresos, ahorros), montos, categorías, notas, fechas, metas de ahorro, presupuestos por categoría, reglas de movimientos recurrentes y búsquedas recientes. Se guardan en una base de datos local cifrada por iOS con protección de datos completa (<code>NSFileProtectionComplete</code>).</li>
-<li><strong>Preferencias no sensibles:</strong> tema, paleta de colores, idioma y ajustes del ritmo de gasto, guardadas en las preferencias locales de la App. Ningún dato financiero se guarda allí.</li>
+<li><strong>Gastos compartidos:</strong> los grupos que creas, los nombres de las personas que agregas a cada grupo, los gastos del grupo (descripción, monto, fecha, quién pagó y cómo se dividió), los pagos registrados entre ustedes y el historial de actividad del grupo. Esas personas son solo nombres que tú escribes: la App no accede a tus contactos, no les pide ningún dato, no les envía nada y no necesitan tener la App. Esta información se guarda en la misma base de datos local cifrada, no cuenta en tus saldos ni presupuestos personales y nunca sale del dispositivo, salvo que tú compartas el resumen de un grupo (sección 6). Te recomendamos registrar solo el nombre o apodo necesario para reconocer a cada persona.</li>
+<li><strong>Preferencias no sensibles:</strong> tema, paleta de colores, idioma, moneda y ajustes del ritmo de gasto, guardadas en las preferencias locales de la App. Ningún dato financiero se guarda allí.</li>
 <li><strong>Configuración de bloqueo:</strong> la preferencia de bloqueo biométrico se guarda en el Llavero (Keychain) del sistema, con accesibilidad restringida a este dispositivo y solo con el equipo desbloqueado.</li>
 </ul>
 <h2>4. Face ID / Touch ID</h2>
 <p>Si activas el bloqueo de la App, la autenticación la realiza iOS mediante el marco <code>LocalAuthentication</code>. La App <strong>solo recibe el resultado (éxito o fallo)</strong>: nunca accede a tus datos biométricos, que permanecen bajo el control exclusivo de Apple y del Secure Enclave de tu dispositivo.</p>
 <h2>5. Copias de seguridad</h2>
 <p>Si tienes activadas las copias de seguridad de tu dispositivo (iCloud o computador), la base de datos local de Pockit puede incluirse en ellas. Esas copias las gestiona Apple conforme a tu configuración y a la política de privacidad de Apple. Las claves guardadas por Pockit en el Llavero <strong>no migran</strong> a copias de seguridad ni a otros dispositivos.</p>
-<h2>6. Exportación de datos (CSV)</h2>
+<h2>6. Exportación de datos (CSV) y resúmenes de grupos</h2>
 <p>La App permite exportar tus movimientos a un archivo CSV. Esta acción <strong>solo ocurre cuando tú la inicias</strong> y tú decides dónde compartir o guardar el archivo. Una vez exportado, la protección de ese archivo queda bajo tu responsabilidad.</p>
+<p>Lo mismo aplica al resumen de un grupo de gastos compartidos (texto, imagen o PDF): solo se genera cuando tú lo pides, incluye únicamente ese grupo —los nombres de sus integrantes, sus gastos y sus saldos— y tú eliges con quién compartirlo. Te recomendamos enviarlo solo a las personas del grupo. Pockit no recibe ninguna copia.</p>
 <h2>7. Importación automática de movimientos (funciones opcionales)</h2>
 <p>Pockit puede registrar movimientos por ti de dos maneras, ambas <strong>desactivadas por defecto</strong> y ambas basadas en automatizaciones de Atajos de Apple que tú mismo creas y controlas. Puedes tener una, las dos o ninguna activas.</p>
 <h3>7.1 Desde los SMS de tu banco</h3>
 <p>Pockit puede registrar movimientos automáticamente a partir de los SMS de tu banco, mediante una automatización de Atajos de Apple que tú mismo creas y controlas. Esta función está <strong>desactivada por defecto</strong> y solo opera si la enciendes en Ajustes.</p>
 <ul>
 <li>La App <strong>no lee tus mensajes</strong>: solo recibe el texto de los SMS que tu propia automatización de Atajos le envía (por ejemplo, los de tu banco).</li>
-<li>Con la función activa, ese texto —junto con los <strong>nombres de tus categorías</strong> (para poder clasificar el gasto en una de ellas)— se envía <strong>cifrado (HTTPS)</strong> a un servidor operado por el desarrollador, que lo procesa con un proveedor de inteligencia artificial (<strong>Anthropic</strong>) únicamente para extraer el monto, el comercio y la categoría del movimiento.</li>
+<li>Con la función activa, ese texto —junto con los <strong>nombres de tus categorías</strong> (para poder clasificar el gasto en una de ellas) y el <strong>código de tu moneda</strong> (por ejemplo, COP, para leer bien el monto)— se envía <strong>cifrado (HTTPS)</strong> a un servidor operado por el desarrollador, que lo procesa con un proveedor de inteligencia artificial (<strong>Anthropic</strong>) únicamente para extraer el monto, el comercio y la categoría del movimiento.</li>
 <li>El texto del SMS <strong>no se almacena</strong> en el servidor ni por el proveedor de IA (Anthropic no usa los datos de su API para entrenar modelos), y <strong>no se vincula con tu identidad</strong>: la App no envía tu nombre, número ni cuentas; solo el identificador aleatorio descrito en el punto 7.3.</li>
 <li>En tu dispositivo solo se guardan el monto, el comercio y la categoría resultantes, como cualquier otro movimiento que registres a mano.</li>
 <li>Si corriges la categoría de un movimiento importado, esa corrección se guarda <strong>solo en tu dispositivo</strong> para clasificar igual los próximos SMS de ese comercio; nunca se envía al servidor. Puedes consultarla y borrarla en Ajustes → Automatización → «Correcciones de categoría».</li>
@@ -71,7 +73,7 @@
 <ul>
 <li>La App <strong>no accede a Wallet</strong> ni a tu historial de transacciones, ni a los datos de tus tarjetas. Solo recibe el monto y el nombre del comercio que tu propia automatización de Atajos le entrega, y únicamente de los pagos sin contacto hechos con tu iPhone o Apple Watch.</li>
 <li>El <strong>monto nunca sale de tu dispositivo</strong>: lo entrega tu iPhone y se guarda tal cual.</li>
-<li>Para elegir la categoría del gasto se envía <strong>cifrado (HTTPS)</strong> únicamente el <strong>nombre del comercio</strong>, junto con los <strong>nombres de tus categorías</strong>, al mismo servidor descrito en el punto 7.1. Ese nombre no se almacena ni se vincula con tu identidad.</li>
+<li>Para elegir la categoría del gasto se envía <strong>cifrado (HTTPS)</strong> únicamente el <strong>nombre del comercio</strong>, junto con los <strong>nombres de tus categorías</strong> y el <strong>código de tu moneda</strong>, al mismo servidor descrito en el punto 7.1. Ese nombre no se almacena ni se vincula con tu identidad.</li>
 <li>Si ya corregiste antes la categoría de ese comercio, la clasificación ocurre <strong>solo en tu dispositivo</strong> y no se envía nada al servidor.</li>
 <li>Si no hay conexión (o el teléfono está bloqueado y la App todavía no puede abrir tus datos), el movimiento <strong>se registra igual</strong> con su monto correcto y queda por ahora en la categoría «Varios». La próxima vez que abras la App con conexión se envía el nombre del comercio para elegir la categoría, como se describe arriba. Si eso no ocurre en 14 días, el movimiento se queda en «Varios».</li>
 <li>Si un mismo cargo llega por las dos vías (el pago con Apple Pay y el SMS del banco), la App lo detecta y conserva <strong>un solo movimiento</strong>.</li>
@@ -94,13 +96,20 @@
 <li>Se usan solo para mejorar la App: no se usan para publicidad ni se comparten con terceros. El servidor los conserva <strong>hasta 13 meses</strong> y luego los borra.</li>
 <li>Puedes apagarlas en <strong>Ajustes → Datos → «Compartir estadísticas de uso»</strong>; al hacerlo se borran los eventos que aún no se habían enviado.</li>
 </ul>
+<h3>7.5 Cambio de moneda con la tasa del día (Pockit Pro)</h3>
+<p>La moneda de Pockit se elige según la región de tu iPhone y puedes cambiarla en Ajustes → Moneda. Si ya tienes montos registrados, puedes conservar los mismos números en la moneda nueva —esto ocurre <strong>solo en tu dispositivo</strong>— o, con Pockit Pro, convertirlos con la tasa de cambio del día.</p>
+<ul>
+<li>Para la conversión, la App pide la tasa al mismo servidor del desarrollador y envía <strong>únicamente los códigos de las dos monedas</strong> (por ejemplo, COP y MXN), junto con el identificador aleatorio, la verificación de App Attest y la constancia de compra del punto 7.3 para comprobar que tienes Pockit Pro.</li>
+<li><strong>Tus montos nunca salen del dispositivo</strong>: el servidor solo devuelve la tasa y la conversión se hace en tu iPhone.</li>
+<li>El servidor obtiene la tasa de un proveedor público de tasas de cambio (ExchangeRate-API) solicitando únicamente el código de la moneda; a ese proveedor no le llega ningún dato tuyo ni de tu dispositivo. El servidor no guarda qué monedas consultaste.</li>
+</ul>
 <h2>8. Permisos del sistema</h2>
 <p>Pockit solo solicita, de forma opcional, el permiso de <strong>Face ID</strong> para proteger el acceso a la App y el de <strong>notificaciones</strong> para avisarte cuando registra un movimiento, cuando está por terminar tu prueba de Pockit Pro o si falta configurar el atajo de SMS. No solicita acceso a ubicación, contactos, cámara, micrófono, fotos ni ningún otro dato del dispositivo. La App no tiene acceso a tus mensajes ni a Wallet: los SMS y los datos de tus pagos solo llegan a Pockit si tu automatización de Atajos se los envía.</p>
 <h2>9. Conservación y supresión</h2>
 <p>Tus datos permanecen en tu dispositivo hasta que tú los elimines. Puedes:</p>
 <ul>
 <li>Borrar movimientos, metas o categorías individualmente dentro de la App.</li>
-<li>Usar la opción <strong>"Eliminar cuenta"</strong> en Ajustes, que borra permanentemente todos los movimientos, presupuestos y metas guardados en el dispositivo.</li>
+<li>Usar la opción <strong>"Eliminar cuenta"</strong> en Ajustes, que borra permanentemente todos los movimientos, presupuestos, metas y grupos de gastos compartidos guardados en el dispositivo.</li>
 <li>Desinstalar la App, lo que elimina su base de datos local.</li>
 </ul>
 <p>El servidor no guarda tus movimientos. Solo conserva los datos técnicos del punto 7.3: el identificador aleatorio con su conteo mensual (que se borra solo a los 70 días), la clave pública de App Attest y, si eres Pro, el número de transacción de Apple; y, si no las apagaste, las estadísticas de uso del punto 7.4 (hasta 13 meses). Puedes pedir su eliminación al correo de contacto.</p>

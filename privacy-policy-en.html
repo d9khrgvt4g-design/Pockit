@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Privacy Policy — Pockit</h1>
-<p><strong>Last updated:</strong> November 1, 2026
+<p><strong>Last updated:</strong> December 9, 2026
 <strong>Effective:</strong> as of the date of publication</p>
 <p>This policy describes how the <strong>Pockit</strong> mobile application (the "App") handles your information, in compliance with Colombia's Statutory Law 1581 of 2012 and Decree 1377 of 2013, and with Apple's App Store privacy guidelines.</p>
 <h2>1. Data controller</h2>
@@ -32,34 +32,36 @@
 <li><strong>Contact email:</strong> feedbackpockit@gmail.com</li>
 </ul>
 <h2>2. Core principle: your data stays on your device</h2>
-<p>Pockit runs <strong>on your iPhone and, by default, with no connection to servers</strong>. Except for the optional automatic import features (section 7), the App:</p>
+<p>Pockit runs <strong>on your iPhone and, by default, with no connection to servers</strong>. Except for the optional features in section 7, the App:</p>
 <ul>
 <li><strong>Does not collect, transmit, or store</strong> your personal or financial data on any server, ours or third-party.</li>
 <li><strong>Does not require an account</strong> or any identifying information.</li>
 <li><strong>Uses no advertising or tracking</strong> of any kind and includes no third-party SDKs. The usage statistics in section 7.4 are our own, <strong>include no financial data</strong>, and can be turned off.</li>
 <li>The developer <strong>has no access</strong> to the information you record in the App.</li>
 </ul>
-<p>If you do not enable automatic import (SMS or Apple Pay) and turn off usage statistics (section 7.4), no data leaves your device. The App Store privacy label reflects only the processing described in section 7: financial information, random identifiers, the subscription's purchase history, and usage data, all <strong>not linked to your identity</strong> and used solely for App functionality, abuse prevention, and improving the App.</p>
+<p>If you do not enable automatic import (SMS or Apple Pay), turn off usage statistics (section 7.4), and do not convert your amounts to another currency at today's rate (section 7.5), no data leaves your device. The App Store privacy label reflects only the processing described in section 7: financial information, random identifiers, the subscription's purchase history, and usage data, all <strong>not linked to your identity</strong> and used solely for App functionality, abuse prevention, and improving the App.</p>
 <h2>3. Information the App stores locally on your device</h2>
 <p>Although no data is collected, the App stores locally, solely to function:</p>
 <ul>
 <li><strong>Financial data you enter:</strong> transactions (expenses, income, savings), amounts, categories, notes, dates, savings goals, category budgets, recurring-transaction rules, and recent searches. These are kept in a local database encrypted by iOS with complete data protection (<code>NSFileProtectionComplete</code>).</li>
-<li><strong>Non-sensitive preferences:</strong> theme, color palette, language, and spending-pace settings, stored in the App's local preferences. No financial data is stored there.</li>
+<li><strong>Shared expenses:</strong> the groups you create, the names of the people you add to each group, the group's expenses (description, amount, date, who paid, and how it was split), the payments recorded between you, and the group's activity history. Those people are just names you type: the App does not access your contacts, asks them for nothing, sends them nothing, and they do not need the App. This information is kept in the same encrypted local database, does not count toward your personal balances or budgets, and never leaves the device unless you share a group's summary (section 6). We recommend entering only the name or nickname you need to recognize each person.</li>
+<li><strong>Non-sensitive preferences:</strong> theme, color palette, language, currency, and spending-pace settings, stored in the App's local preferences. No financial data is stored there.</li>
 <li><strong>Lock configuration:</strong> the biometric-lock preference is stored in the system Keychain, restricted to this device and accessible only while the device is unlocked.</li>
 </ul>
 <h2>4. Face ID / Touch ID</h2>
 <p>If you enable the App lock, authentication is performed by iOS through the <code>LocalAuthentication</code> framework. The App <strong>only receives the result (success or failure)</strong>: it never accesses your biometric data, which remains under the exclusive control of Apple and your device's Secure Enclave.</p>
 <h2>5. Backups</h2>
 <p>If you have device backups enabled (iCloud or computer), Pockit's local database may be included in them. Those backups are managed by Apple according to your settings and Apple's privacy policy. Keys Pockit stores in the Keychain <strong>do not migrate</strong> to backups or other devices.</p>
-<h2>6. Data export (CSV)</h2>
+<h2>6. Data export (CSV) and group summaries</h2>
 <p>The App lets you export your transactions to a CSV file. This happens <strong>only when you initiate it</strong>, and you decide where to share or save the file. Once exported, protecting that file is your responsibility.</p>
+<p>The same applies to a shared-expense group's summary (text, image, or PDF): it is created only when you ask for it, includes only that group—its members' names, expenses, and balances—and you choose who to share it with. We recommend sending it only to the people in the group. Pockit receives no copy.</p>
 <h2>7. Automatic transaction import (optional features)</h2>
 <p>Pockit can log transactions for you in two ways, both <strong>off by default</strong> and both based on Apple Shortcuts automations that you create and control yourself. You can have either, both, or neither enabled.</p>
 <h3>7.1 From your bank's SMS messages</h3>
 <p>Pockit can log transactions automatically from your bank's SMS messages, through an Apple Shortcuts automation that you create and control yourself. This feature is <strong>off by default</strong> and only works if you enable it in Settings.</p>
 <ul>
 <li>The App <strong>does not read your messages</strong>: it only receives the text of the SMS messages that your own Shortcuts automation sends to it (for example, your bank's).</li>
-<li>With the feature on, that text —along with your <strong>category names</strong> (so the expense can be classified into one of them)— is sent <strong>encrypted (HTTPS)</strong> to a server operated by the developer, which processes it with an artificial-intelligence provider (<strong>Anthropic</strong>) solely to extract the transaction's amount, merchant, and category.</li>
+<li>With the feature on, that text —along with your <strong>category names</strong> (so the expense can be classified into one of them) and your <strong>currency code</strong> (for example, USD, so the amount is read correctly)— is sent <strong>encrypted (HTTPS)</strong> to a server operated by the developer, which processes it with an artificial-intelligence provider (<strong>Anthropic</strong>) solely to extract the transaction's amount, merchant, and category.</li>
 <li>The SMS text is <strong>not stored</strong> on the server or by the AI provider (Anthropic does not use API data to train models), and it is <strong>not linked to your identity</strong>: the App sends no name, phone number, or accounts; only the random identifier described in section 7.3.</li>
 <li>Only the resulting amount, merchant, and category are saved on your device, like any transaction you enter by hand.</li>
 <li>If you correct the category of an imported transaction, that correction is stored <strong>on your device only</strong>, so texts from that merchant are filed the same way from then on; it is never sent to the server. You can review and delete it in Settings → Automation → "Category corrections".</li>
@@ -71,7 +73,7 @@
 <ul>
 <li>The App <strong>has no access to Wallet</strong>, to your transaction history, or to your card details. It only receives the amount and merchant name that your own Shortcuts automation hands to it, and only for contactless payments made with your iPhone or Apple Watch.</li>
 <li>The <strong>amount never leaves your device</strong>: it comes from your iPhone and is stored as is.</li>
-<li>To pick a category, only the <strong>merchant name</strong> is sent <strong>encrypted (HTTPS)</strong>, together with the <strong>names of your categories</strong>, to the same server described in section 7.1. That name is neither stored nor linked to your identity.</li>
+<li>To pick a category, only the <strong>merchant name</strong> is sent <strong>encrypted (HTTPS)</strong>, together with the <strong>names of your categories</strong> and your <strong>currency code</strong>, to the same server described in section 7.1. That name is neither stored nor linked to your identity.</li>
 <li>If you have previously corrected the category for that merchant, classification happens <strong>on your device only</strong> and nothing is sent to the server.</li>
 <li>If you are offline (or your phone is locked and the App can't open your data yet), the transaction is <strong>still logged</strong> with its correct amount and stays in the "Other" category for now. The next time you open the App with a connection, the merchant name is sent to choose the category, as described above. If that doesn't happen within 14 days, the transaction stays in "Other".</li>
 <li>If the same charge arrives through both paths (the Apple Pay payment and your bank's SMS), the App detects it and keeps <strong>a single transaction</strong>.</li>
@@ -94,13 +96,20 @@
 <li>They are used only to improve the App: never for advertising, and they are not shared with third parties. The server keeps them for <strong>up to 13 months</strong> and then deletes them.</li>
 <li>You can turn them off in <strong>Settings → Data → "Share usage statistics"</strong>; doing so deletes any events that had not been sent yet.</li>
 </ul>
+<h3>7.5 Changing currency at today's rate (Pockit Pro)</h3>
+<p>Pockit picks its currency from your iPhone's region, and you can change it in Settings → Currency. If you already have amounts recorded, you can keep the same numbers in the new currency —this happens <strong>only on your device</strong>— or, with Pockit Pro, convert them at today's exchange rate.</p>
+<ul>
+<li>To convert, the App asks the same developer server for the rate and sends <strong>only the codes of the two currencies</strong> (for example, USD and CAD), together with the random identifier, the App Attest verification, and the purchase record from section 7.3 to confirm that you have Pockit Pro.</li>
+<li><strong>Your amounts never leave the device</strong>: the server only returns the rate, and the conversion happens on your iPhone.</li>
+<li>The server gets the rate from a public exchange-rate provider (ExchangeRate-API) by requesting only the currency code; that provider receives no data about you or your device. The server does not keep which currencies you looked up.</li>
+</ul>
 <h2>8. System permissions</h2>
 <p>Pockit only requests, optionally, the <strong>Face ID</strong> permission to protect access to the App and the <strong>notifications</strong> permission to let you know when it logs a transaction, when your Pockit Pro trial is about to end, or if the SMS shortcut still needs to be set up. It does not request access to location, contacts, camera, microphone, photos, or any other device data. The App has no access to your messages or to Wallet: SMS messages and payment data only reach Pockit if your Shortcuts automation sends them to it.</p>
 <h2>9. Retention and deletion</h2>
 <p>Your data remains on your device until you delete it. You can:</p>
 <ul>
 <li>Delete individual transactions, goals, or categories within the App.</li>
-<li>Use <strong>"Delete account"</strong> in Settings, which permanently erases all transactions, budgets, and goals stored on the device.</li>
+<li>Use <strong>"Delete account"</strong> in Settings, which permanently erases all transactions, budgets, goals, and shared-expense groups stored on the device.</li>
 <li>Uninstall the App, which removes its local database.</li>
 </ul>
 <p>The server does not store your transactions. It keeps only the technical data in section 7.3: the random identifier with its monthly count (deleted automatically after 70 days), the App Attest public key and, if you are Pro, Apple's transaction number; and, unless you turned them off, the usage statistics in section 7.4 (up to 13 months). You can request their deletion at the contact email.</p>

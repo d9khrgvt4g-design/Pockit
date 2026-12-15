@@ -1,6 +1,6 @@
 # Terms of Service — Pockit
 
-**Last updated:** October 30, 2026  
+**Last updated:** December 14, 2026  
 
 These Terms of Service (the "Terms") are an end-user license agreement (EULA) between you (the "User") and **Juan Marulanda**, a natural person domiciled in Bogotá, Colombia (the "Developer"), regarding the use of the **Pockit** mobile application (the "App"), distributed through Apple's App Store. By downloading or using the App you accept these Terms. If you do not agree, do not use the App.
 
@@ -12,13 +12,15 @@ Pockit is a **personal finance tool for individual use** that lets you record ex
 
 The App can be used **for free** with no time limit: manual entry, history, budgets, reports and Apple Pay capture have no cost. The features that use artificial intelligence—reading your bank's SMS and categorizing transactions automatically—have a **limited number of uses per month** on the free plan.
 
-**Pockit Pro** is an auto-renewing subscription that removes that limit. It is offered as an annual and a monthly plan, at the prices the App shows in your currency before you buy. Terms:
+**Pockit Pro** is an auto-renewing subscription that removes that monthly limit, subject to the fair use described below. It is offered as an annual and a monthly plan, at the prices the App shows in your currency before you buy. Terms:
 
 - **Payment and renewal.** Payment is charged to your Apple Account when you confirm the purchase. The subscription **renews automatically** for the same period and price unless you cancel it at least **24 hours before** the end of the current period; renewal is charged within those 24 hours.
 - **Free trial.** If the plan includes a free trial, nothing is charged during the trial; when it ends, the subscription starts being charged automatically unless you cancel before. The trial is offered once per Apple Account. We'll remind you two days before it ends.
 - **Cancellation.** You can manage or cancel the subscription at any time from Settings → your name → Subscriptions on your iPhone (or from Pockit's Settings). If you cancel, you keep Pro until the end of the period already paid.
 - **Refunds.** Payments are processed by Apple; refund requests are made to Apple under its policies.
 - **Price changes.** If the price changes, Apple notifies you in advance under its rules and, when applicable, asks for your consent before charging the new price.
+- **Fair use.** Pockit Pro is meant for one person's transactions. To prevent abuse, the artificial intelligence features have a cap per subscription, currently **100 requests per day and 1,000 per month**, well above normal personal use. The Developer may adjust that cap, but not below what normal personal use requires. If you reach it you are not charged anything extra: SMS messages are kept on your device to be tried again later, Apple Pay payments are still recorded without an automatic category, and the rest of the App works as usual. The free plan also has a daily cap on attempts.
+- **Devices.** Each subscription works on up to **5 installations at a time**. An installation that goes 30 days without using these features may give up its place to another.
 
 ## 3. License
 

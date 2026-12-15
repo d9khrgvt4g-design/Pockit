@@ -22,7 +22,7 @@
 </head>
 <body>
 <h1>Privacy Policy — Pockit</h1>
-<p><strong>Last updated:</strong> December 12, 2026
+<p><strong>Last updated:</strong> December 14, 2026
 <strong>Effective:</strong> as of the date of publication</p>
 <p>This policy describes how the <strong>Pockit</strong> mobile application (the "App") handles your information, in compliance with Colombia's Statutory Law 1581 of 2012 and Decree 1377 of 2013, and with Apple's App Store privacy guidelines.</p>
 <h2>1. Data controller</h2>
@@ -80,11 +80,11 @@
 <li>You can turn the feature off at any time in Settings and delete the automation from the Shortcuts app.</li>
 </ul>
 <h3>7.3 Free plan, Pockit Pro, and App verification</h3>
-<p>The features in sections 7.1 and 7.2 use artificial intelligence, which has a cost per use. The free plan includes a limited number of <strong>automatic entries per month</strong> (each SMS read and each Apple Pay payment categorized counts as one); <strong>Pockit Pro</strong> has no such limit. Recording an Apple Pay payment does not count, only choosing its category. To keep that count and prevent abuse:</p>
+<p>The features in sections 7.1 and 7.2 use artificial intelligence, which has a cost per use. The free plan includes a limited number of <strong>automatic entries per month</strong> (each SMS read and each Apple Pay payment categorized counts as one); <strong>Pockit Pro</strong> has no such monthly limit, only a <strong>fair use</strong> cap to prevent abuse (see the Terms of Service, section 2). Recording an Apple Pay payment does not count, only choosing its category. To keep that count and prevent abuse:</p>
 <ul>
-<li>When installed, the App generates a <strong>random identifier</strong> that is unrelated to your name, phone number, Apple ID, or accounts, and sends it with each request described in sections 7.1 and 7.2. The server stores <strong>only</strong> that identifier, the month, and the number of uses; that count is <strong>deleted automatically after 70 days</strong>. So that reinstalling does not reset the count, the identifier is kept in your iPhone's Keychain even if you delete the App.</li>
-<li>To check that requests come from the genuine App and not from another program, the App uses Apple's <strong>App Attest</strong>: your iPhone generates a key and the server stores only its <strong>public key</strong>, with no data about you.</li>
-<li>If you have Pockit Pro, the App sends the <strong>Apple-signed proof of purchase</strong> (product, dates, and Apple's transaction number) to verify the subscription. The server stores that transaction number together with the identifiers of the installations using it (up to 10), to prevent a subscription from being shared. It <strong>does not receive</strong> your name, email, or payment method: Apple handles those.</li>
+<li>When installed, the App generates a <strong>random identifier</strong> that is unrelated to your name, phone number, Apple ID, or accounts, and sends it with each request described in sections 7.1 and 7.2. The server stores <strong>only</strong> that identifier and how many requests it has made that day and that month; those counts are <strong>deleted automatically after 70 days without use</strong>. So that reinstalling does not reset the count, the identifier is kept in your iPhone's Keychain even if you delete the App.</li>
+<li>To check that requests come from the genuine App and not from another program, the App uses Apple's <strong>App Attest</strong>: your iPhone generates a key and the server stores only its <strong>public key</strong> and a counter that prevents the same request from being repeated, with no data about you.</li>
+<li>If you have Pockit Pro, the App sends the <strong>Apple-signed proof of purchase</strong> (product, dates, and Apple's transaction number) to verify the subscription. The server stores that transaction number, the identifiers of the installations using it (up to 5 at a time) with the <strong>date each was last used</strong>, and how many requests the subscription has made that day and that month. This is used to prevent a subscription from being shared or abused. It <strong>does not receive</strong> your name, email, or payment method: Apple handles those.</li>
 <li>If you are on the free plan and have already used the month's automatic entries, the text of incoming SMS is stored <strong>on your device, encrypted, without being sent</strong>, for up to <strong>60 days</strong>: if you subscribe to Pockit Pro it is processed then (with the date it arrived); otherwise it is deleted.</li>
 <li>None of this data is used for advertising or shared with third parties.</li>
 </ul>
@@ -112,7 +112,7 @@
 <li>Use <strong>"Delete account"</strong> in Settings, which permanently erases all transactions, budgets, goals, and shared-expense groups stored on the device.</li>
 <li>Uninstall the App, which removes its local database.</li>
 </ul>
-<p>The server does not store your transactions. It keeps only the technical data in section 7.3: the random identifier with its monthly count (deleted automatically after 70 days), the App Attest public key and, if you are Pro, Apple's transaction number; and, unless you turned them off, the usage statistics in section 7.4 (up to 13 months). You can request their deletion at the contact email.</p>
+<p>The server does not store your transactions. It keeps only the technical data in section 7.3: the random identifier with its daily and monthly counts (deleted automatically after 70 days without use), the App Attest public key with its counter and, if you are Pro, Apple's transaction number with the installations using it, the date each was last used, and its counts; and, unless you turned them off, the usage statistics in section 7.4 (up to 13 months). You can request their deletion at the contact email.</p>
 <h2>10. Your rights (habeas data)</h2>
 <p>Under articles 8, 14, and 15 of Law 1581 of 2012, you have the right to know, update, rectify, and delete your information, and to revoke any authorization. Because of the App's local-only design, <strong>you exercise these rights directly and without intermediaries</strong>, by editing or deleting your information inside Pockit.</p>
 <p>For questions or claims regarding this policy, write to <strong>feedbackpockit@gmail.com</strong>. Inquiries will be answered within a maximum of ten (10) business days and claims within a maximum of fifteen (15) business days from receipt, as required by law. If you believe your rights have been violated, you may contact Colombia's <strong>Superintendence of Industry and Commerce (SIC)</strong> — <a href="https://www.sic.gov.co">www.sic.gov.co</a> — after first raising the inquiry or claim with the controller.</p>
